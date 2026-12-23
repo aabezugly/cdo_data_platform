@@ -147,12 +147,12 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 .card h2{font-size:24px;font-weight:700}
 .card .k{color:var(--acc);font-weight:700;font-size:14px;margin:0 0 6px}
 .card p{margin:10px 0 0}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start}
-.fig{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
-.fig b{display:block;font:700 26px/1.15 Unbounded,sans-serif;color:var(--fig)}
-.fig span{font-size:14px;color:var(--mut)}
+.figs{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 22px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.fig b{flex:0 0 160px;font:700 28px/1.15 Unbounded,sans-serif;color:var(--fig);white-space:nowrap}
+.fig span{font-size:16px;color:var(--mut)}
 .note{grid-column:1/-1;font-size:13px;color:var(--mut);margin:0}
-@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr)}.fig b{font-size:20px}}
+@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr)}.fig b{flex-basis:140px;font-size:24px}}
 </style>
 <section class="info">
   <div class="card" aria-live="polite">
@@ -206,14 +206,15 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 .sec .ey{color:var(--acc);font-weight:700;font-size:15px;margin:0}
 .sec .lead{margin:0 0 24px;color:var(--mut);max-width:760px;font-size:17px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.kp{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.kp b{display:block;font:700 clamp(26px,3vw,40px)/1.1 Unbounded,sans-serif;color:var(--fig);white-space:nowrap}
+.kp{container-type:inline-size;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.kp b{display:block;font:700 min(38px,11.6cqi)/1.15 Unbounded,sans-serif;color:var(--fig);white-space:nowrap}
 .kp span{display:block;margin-top:8px;color:var(--mut);font-size:15px;line-height:1.4}
 .kp.dk{background:var(--ink);border-color:var(--ink)}.kp.dk b{color:var(--bg)}.kp.dk span{color:var(--bg);opacity:.8}
 .kp.or{background:#B93F08;border-color:#B93F08}.kp.or b,.kp.or span{color:#fff}
 .val{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:22px;padding-top:20px;border-top:2px solid var(--ink)}
 .val p{margin:0;font-size:15.5px;color:var(--mut)}.val b{color:var(--ink)}
 @media(max-width:900px){.kpis,.val{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kpis,.val,.bt{grid-template-columns:minmax(0,1fr)!important}.kpis .kp b,.bt .kp b{font-size:28px}}
 </style>
 <section class="sec" style="padding-top:30px" id="s-results">
   <p class="ey">Директор офиса больших данных · М.Видео-Эльдорадо · с июля 2013</p>
@@ -246,9 +247,10 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 .st h3{margin:4px 0 0;font:700 17px/1.3 Manrope,sans-serif}
 .st p{margin:0;font-size:15px;line-height:1.45;color:var(--mut)}
 .st.hl i{background:#E8590C;border-color:#E8590C}.st.nw .y{color:var(--fig)}.st.nw i{background:#2546D6}
-@media(max-width:1000px){.tl{grid-template-columns:minmax(0,1fr)}.tl::before{display:none}.st{grid-template-columns:110px minmax(0,1fr);column-gap:16px}.st i{display:none}.st .y{grid-row:span 2}}
+@media(max-width:1300px){.st h3{font-size:16px}.st p{font-size:14px}}
+@media(max-width:1100px){.st h3{font-size:17px}.st p{font-size:15px}.tl{grid-template-columns:minmax(0,1fr)}.tl::before{display:none}.st{grid-template-columns:110px minmax(0,1fr);column-gap:16px}.st i{display:none}.st .y{grid-row:span 2}}
 .bt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
-.bt .kp b{font-size:clamp(22px,2.2vw,30px)}
+.bt .kp b{font-size:min(30px,9.6cqi)}
 @media(max-width:900px){.bt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}</style>
 <section class="sec" id="s-path">
   <p class="ey">13 лет 6 месяцев · М.Видео-Эльдорадо</p>
