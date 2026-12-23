@@ -3,35 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Александр Безуглый — платформа данных и опыт</title>
-<meta name="claude:search" content="Портфолио директора по данным: сначала интерактивный демо-стенд дата-платформы, затем ключевые результаты, ИИ в работе и путь 2013–2026 с фото и контактами. Демо-стенд — анимированная схема, где блоки данных, как жирные тире, бегут по пунктирным стрелкам от исходных баз, Kafka и API через ETL-движок m.orders в DLH (а из SAP через CDC напрямую), с проверкой качества m.DQ, в ClickHouse, BI (Superset, Redash), к рассылкам в мессенджеры, m.Cube, каталогу данных m.Data и AI-агенту. Светлый бежевый или тёмный фон на выбор; щелчок по узлу подсвечивает его потоки и показывает описание. Похоже на схему архитектуры данных или пайплайна в духе data lineage.">
+<title>Александр Безуглый — директор по данным</title>
+<meta name="claude:search" content="Сайт-портфолио директора по данным: стартовый экран с фото, кратким рассказом и контактами и три крупные плашки — архитектура дата-платформы с живой анимированной схемой потоков, опыт работы с результатами и таймлайном 2013–2026, публичные выступления. В разделах сверху остаются кнопка «Назад», контакты и смена темы. Резюме, CV, personal site.">
+<meta name="description" content="Директор по данным: дата-платформа с ИИ, опыт 2013–2026, публичные выступления.">
+<meta property="og:title" content="Александр Безуглый — директор по данным">
+<meta property="og:description" content="Дата-платформа с ИИ, опыт работы и публичные выступления">
+<meta property="og:image" content="https://aabezugly.github.io/cdo_data_platform/portrait.jpg">
 <script>try{const m=localStorage.getItem('flow-mode');document.documentElement.dataset.mode=m==='dark'||m==='light'?m:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(_){document.documentElement.dataset.mode=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}</script>
+<script>function viewOf(){const h=location.hash.slice(1);return({platform:'platform',map:'platform',ai:'platform',experience:'experience',results:'experience',path:'experience',talks:'talks'})[h]||'home'}document.documentElement.dataset.view=viewOf()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#F5F3EF;--panel:#FFFFFF;--line:#DAD6CE;--ink:#111418;--mut:#5B6270;--tile:#FFFFFF;--tst:#CFC9BE;--edge:#A9A196;--hi:#2546D6;--fig:#2546D6;--src:#2546D6;--etl:#7B3FE4;--dq:#0E9F6E;--out:#E8590C;--cat:#0891B2}
-:root[data-mode=dark]{color-scheme:dark;--bg:#0b1433;--panel:#121d45;--line:#26346b;--ink:#eef2ff;--mut:#9aa7d6;--tile:#15225a;--tst:#33468f;--edge:#4a5ea8;--hi:#4fc1c6;--fig:#f7e463;--src:#4fc1c6;--etl:#8f9bff;--dq:#f7e463;--out:#ff8a5c;--cat:#d08cff}
+:root{color-scheme:light;--bg:#F5F3EF;--panel:#FFFFFF;--line:#DAD6CE;--ink:#111418;--mut:#5B6270;--tile:#FFFFFF;--tst:#CFC9BE;--edge:#A9A196;--hi:#2546D6;--fig:#2546D6;--src:#2546D6;--etl:#7B3FE4;--dq:#0E9F6E;--out:#E8590C;--cat:#0891B2;--acc:#B93F08}
+:root[data-mode=dark]{color-scheme:dark;--bg:#0b1433;--panel:#121d45;--line:#26346b;--ink:#eef2ff;--mut:#9aa7d6;--tile:#15225a;--tst:#33468f;--edge:#4a5ea8;--hi:#4fc1c6;--fig:#f7e463;--src:#4fc1c6;--etl:#8f9bff;--dq:#f7e463;--out:#ff8a5c;--cat:#d08cff;--acc:#ff8a5c}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;transition:background .3s}
 h1,h2{font-family:Unbounded,sans-serif;line-height:1.1;margin:0}
 button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[data-view=home] .v:not(#v-home),[data-view=platform] .v:not(#v-platform),[data-view=experience] .v:not(#v-experience),[data-view=talks] .v:not(#v-talks),[data-view=home] .top .in>:not(.icb){display:none}
+.vh{max-width:1400px;margin:0 auto;padding:30px 20px 12px;display:flex;gap:16px;align-items:flex-end;justify-content:space-between}
+.vh h1{font-weight:700;font-size:clamp(26px,3.4vw,42px);overflow-wrap:break-word}.vh p{margin:10px 0 0;color:var(--mut);max-width:680px}
+a:focus-visible,.icb:focus-visible,.n:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 </style>
 </head>
 <body>
-<style>
-header{max-width:1400px;margin:0 auto;padding:28px 20px 8px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between}
-header h1{font-weight:700;font-size:clamp(28px,3.6vw,44px)}
-header p{margin:10px 0 0;color:var(--mut);max-width:640px}
-.n:focus-visible{outline:3px solid var(--out);outline-offset:3px}
-</style>
-<header>
-  <div>
-    <h1>Разработанная платформа данных с ИИ</h1>
-    <p>От источника до отчёта в мессенджере — за минуты. Нажмите на любой узел, чтобы подсветить его потоки.</p>
-  </div>
-</header>
-
 <style>
 .stage{max-width:1400px;margin:0 auto;padding:0 8px}
 .wrap{overflow-x:auto}
@@ -52,17 +48,77 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 .e.cat{stroke:var(--cat);stroke-dasharray:2 6;opacity:.8}
 .ahc{fill:var(--cat)}
 .lg text{font:500 13px Manrope,sans-serif;fill:var(--mut)}
-#rm{display:none;margin:0 20px;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-size:14px}
-#rm.show{display:block}
-.jump{max-width:1400px;margin:0 auto;padding:0 20px 8px;display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-weight:600}.jump .lk{display:flex;gap:18px;flex-wrap:wrap}
-.ib{display:flex;gap:6px}.icb{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;background:transparent;cursor:pointer;color:var(--mut);padding:0}.icb:hover{color:var(--ink);border-color:var(--mut)}.icb:focus-visible{outline:3px solid var(--out);outline-offset:2px}
+.icb{display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;background:transparent;cursor:pointer;color:var(--mut);padding:0}.icb:hover{color:var(--ink);border-color:var(--mut)}
 .icb svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.icb .pl{fill:currentColor;stroke:none}
-.icb .moon,:root[data-mode=dark] .icb .sun{display:none}:root[data-mode=dark] .icb .moon{display:inline}#play .pl,#play.off .pz{display:none}#play.off .pl{display:inline}.jump a{color:var(--hi);text-decoration:none;padding:6px 0}.jump a:hover{text-decoration:underline}
+.icb .moon,:root[data-mode=dark] .icb .sun{display:none}:root[data-mode=dark] .icb .moon{display:inline}#play .pl,#play.off .pz{display:none}#play.off .pl{display:inline}
 .grp{font:600 13px Manrope,sans-serif;fill:var(--mut)}
 </style>
-<nav class="jump"><div class="lk"><a href="#map">Схема</a><a href="#results">Результаты</a><a href="#ai">ИИ в работе</a><a href="#path">Путь 2013–2026</a></div>
-<div class="ib"><button id="theme" class="icb" aria-label="Тёмная тема" title="Сменить тему"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
-<button id="play" class="icb" aria-label="Пауза" title="Пауза / пуск"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pz" d="M8 5v14M16 5v14"/><path class="pl" d="M7 4.5l13 7.5-13 7.5z"/></svg></button></div></nav>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+[data-view=home] .top{position:absolute;right:0;background:none;border:0}
+.top .in{max-width:1400px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.who{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
+.who img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.who b{display:block;line-height:1.25}.who span{font-size:14px;color:var(--mut);display:block;line-height:1.3}
+.ct{margin-left:auto;display:flex;gap:4px 18px}
+.ct a{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}.ct a:hover{color:var(--hi)}
+.back svg,.ct svg,.con svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.icb{width:44px;height:44px;flex:none}[data-view=home] #theme{margin-left:auto}
+@media(max-width:900px){.ct{gap:0}.ct a{width:44px;justify-content:center}.ct a span{display:none}}
+@media(max-width:560px){.top .in{gap:8px;padding:8px 12px}.back{width:44px;padding:0;justify-content:center}.back span,.who span{display:none}.who b{font-size:14px}.who img{width:40px;height:40px}}
+</style>
+<div class="top"><div class="in">
+  <a class="back" href="#home" aria-label="Назад на главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Назад</span></a>
+  <a class="who" href="#home"><img src="photo.jpg" alt=""><div><b>Александр Безуглый</b><span>Директор по данным</span></div></a>
+  <div class="ct"><a href="tel:+79055355015" aria-label="Позвонить: +7 905 535-50-15"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>+7 905 535-50-15</span></a><a href="mailto:aabezugly@gmail.com" aria-label="Написать: aabezugly@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>aabezugly@gmail.com</span></a></div>
+  <button id="theme" class="icb" aria-label="Тёмная тема" title="Сменить тему"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
+</div></div>
+<style>
+.more{max-width:1400px;margin:0 auto;padding:40px 20px 56px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.more a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:76px;padding:14px 24px;border-radius:18px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font:700 18px/1.25 Unbounded,sans-serif;text-decoration:none}
+.more a:hover{border-color:var(--hi);color:var(--hi)}.more svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:640px){.more{grid-template-columns:minmax(0,1fr)}.more a{font-size:16px}}
+</style>
+<style>
+#v-home{max-width:1240px;margin:0 auto;padding:36px 20px 48px}
+.hero{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;align-items:center}
+.hero img{width:100%;aspect-ratio:6/7;object-fit:cover;border-radius:28px;display:block}
+.hero h1{font-size:clamp(30px,4.6vw,54px);font-weight:700}
+.hero .rl{margin:12px 0 0;font-weight:700;font-size:19px;color:var(--acc)}
+.hero .ab{margin:12px 0 0;font-size:18px;max-width:720px}
+.con{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.con a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border-radius:14px;border:1.5px solid var(--ink);color:var(--ink);font-weight:700;text-decoration:none}
+.con a:hover{background:var(--ink);color:var(--bg)}.con span{color:var(--mut);font-size:15px}
+.go{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.go a{display:flex;flex-direction:column;min-height:236px;padding:22px 24px;border-radius:26px;color:#fff;text-decoration:none;transition:transform .2s}
+.go a:hover{transform:translateY(-4px)}
+.go svg{width:100%;height:64px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.go b{font:700 clamp(20px,2vw,25px)/1.2 Unbounded,sans-serif;margin-top:auto;padding-top:18px}.go p{margin:8px 0 0;font-size:16px;line-height:1.4}
+.g1{background:#2546D6}.g2{background:#1B2440}.g3{background:#B93F08}[data-mode=dark] .g2{background:#33468f}
+.fl{stroke-dasharray:14 22;stroke-width:6;animation:fl 1.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-36}}
+@media(max-width:820px){.go{grid-template-columns:minmax(0,1fr)}.go a{min-height:190px}.hero{grid-template-columns:130px minmax(0,1fr);gap:20px;align-items:start}}
+@media(max-width:560px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{width:150px}}
+</style>
+<main class="v" id="v-home">
+  <div class="hero">
+    <img src="portrait.jpg" alt="Александр Безуглый на Форуме ИТ и инноваций в ритейле">
+    <div>
+      <h1>Александр Безуглый</h1>
+      <p class="rl">Директор по данным · М.Видео-Эльдорадо</p>
+      <p class="ab">13 лет развиваю данные в крупной рознице. Руковожу офисом больших данных: команда 70+ человек и собственная платформа с ИИ, которой пользуются 1000+ сотрудников.</p>
+      <div class="con"><a href="tel:+79055355015"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>+7 905 535-50-15</a><a href="mailto:aabezugly@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>aabezugly@gmail.com</a></div>
+      <div class="con" style="margin-top:12px"><span>Ищу роль CDO / CIO / CTO · Москва · офис, гибрид или удалённо</span></div>
+    </div>
+  </div>
+  <nav class="go" aria-label="Разделы">
+    <a class="g1" href="#platform"><svg viewBox="0 0 300 72" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><rect x="2" y="14" width="44" height="44" rx="12"/><rect x="118" y="14" width="44" height="44" rx="12"/><rect x="234" y="14" width="44" height="44" rx="12"/><path class="fl" d="M56 36h52M172 36h52"/><path d="M13 30h22M13 42h22M128 30l12-5 12 5-12 5zM128 40l12 5 12-5M246 46v-9M256 46V26M266 46V33"/></svg><b>Архитектура дата-платформы</b><p>Живая схема: от источников до отчёта в мессенджере и AI-агента</p></a>
+    <a class="g2" href="#experience"><svg viewBox="0 0 300 72" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M4 60h50V46h54V32h54V18h54V6h60"/><g fill="#fff"><circle cx="30" cy="60" r="5"/><circle cx="82" cy="46" r="5"/><circle cx="136" cy="32" r="5"/><circle cx="190" cy="18" r="5"/><circle cx="246" cy="6" r="5"/></g></svg><b>Опыт работы</b><p>Результаты в цифрах и путь 2013–2026</p></a>
+    <a class="g3" href="#talks"><svg viewBox="0 0 300 72" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><rect x="18" y="4" width="24" height="40" rx="12"/><path d="M8 32a22 22 0 0 0 44 0M30 54v14M18 68h24M76 26v20M94 16v40M112 26v20M130 8v56M148 22v28M166 30v12"/></svg><b>Публичные выступления</b><p>Форум «Управление данными 2025»: мониторинг качества данных</p></a>
+  </nav>
+</main>
+<main class="v" id="v-platform">
+<div class="vh"><div><h1>Разработанная платформа данных с ИИ</h1><p>От источника до отчёта в мессенджере — за минуты. Нажмите на любой узел, чтобы подсветить его потоки.</p></div><button id="play" class="icb" aria-label="Пауза" title="Пауза / пуск"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pz" d="M8 5v14M16 5v14"/><path class="pl" d="M7 4.5l13 7.5-13 7.5z"/></svg></button></div>
 <section class="stage">
   <div class="wrap">
     <svg id="map" viewBox="0 0 1440 790" role="img" aria-label="Схема: исходные БД, Kafka и API → m.orders → DLH; SAP → CDC → DLH; DLH ⇄ m.DQ → ClickHouse → Superset и Redash → скриншотер → Telegram, MAX, Mattermost, Email; ClickHouse → m.Cube; метаданные из m.orders, DLH, ClickHouse, Superset и Redash → каталог m.Data → AI-агент">
@@ -89,7 +145,7 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 .info{max-width:1400px;margin:8px auto 0;padding:0 20px 24px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
 .card h2{font-size:24px;font-weight:700}
-.card .k{color:var(--out);font-weight:700;font-size:14px;margin:0 0 6px}
+.card .k{color:var(--acc);font-weight:700;font-size:14px;margin:0 0 6px}
 .card p{margin:10px 0 0}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start}
 .fig{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
@@ -114,23 +170,54 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 
 
 <style>
+.ai{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px}
+.ai ul{margin:0;padding:24px 26px 24px 46px;background:#2546D6;color:#fff;border-radius:20px;display:grid;gap:14px;font-size:17px}
+.ai li::marker{color:#FF8A4C}
+.ai .side{display:grid;gap:14px;align-content:start}
+.ai .big{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.ai .big b{display:block;font:700 44px/1 Unbounded,sans-serif;color:var(--fig)}
+.ai .big p{margin:8px 0 0;color:var(--mut)}
+@media(max-width:900px){.ai{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="s-ai">
+  <p class="ey">ИИ в ежедневной работе</p>
+  <h2>ИИ — рабочий инструмент, а не пилот</h2>
+  <div class="ai">
+    <ul>
+      <li><b>Единая мета-модель над core-витринами</b> — AI-агенты отвечают на достоверных данных</li>
+      <li><b>Метаданные и онтология</b> собираются с помощью ИИ</li>
+      <li><b>Data Catalogue 2.0</b> со встроенным AI-агентом</li>
+      <li><b>Собственный аналитический AI-агент</b> — ответ на «покажи продажи сегодня в Санкт-Петербурге» прямо в мессенджере</li>
+      <li><b>SDD</b> — команды платформы и инструментов ведут AI-разработку по спецификациям</li>
+    </ul>
+    <div class="side">
+      <div class="big"><b>100%</b><p>сотрудников Дата Офиса используют ИИ</p></div>
+      <div class="big"><p style="margin:0;color:var(--ink)"><b style="display:inline;font:700 16px Manrope,sans-serif;color:var(--ink)">Миграции 2025–26:</b> собственная сборка DLH on-prem и полный уход с Yandex Cloud Managed Greenplum, единая платформа отчётности, отказ от ряда legacy-решений.</p></div>
+    </div>
+  </div>
+</section>
+
+<nav class="more" aria-label="Другие разделы"><a href="#experience">Опыт работы<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#talks">Публичные выступления<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+</main>
+<main class="v" id="v-experience">
+<style>
 .sec{max-width:1400px;margin:0 auto;padding:56px 20px 8px}
-.sec>h2{font-size:clamp(26px,3vw,38px);font-weight:700;margin:6px 0 10px}
-.sec .ey{color:var(--out);font-weight:700;font-size:15px;margin:0}
+.sec>h2,.sec>h1{font-size:clamp(26px,3vw,38px);font-weight:700;margin:6px 0 10px}
+.sec .ey{color:var(--acc);font-weight:700;font-size:15px;margin:0}
 .sec .lead{margin:0 0 24px;color:var(--mut);max-width:760px;font-size:17px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .kp{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
 .kp b{display:block;font:700 clamp(26px,3vw,40px)/1.1 Unbounded,sans-serif;color:var(--fig);white-space:nowrap}
 .kp span{display:block;margin-top:8px;color:var(--mut);font-size:15px;line-height:1.4}
 .kp.dk{background:var(--ink);border-color:var(--ink)}.kp.dk b{color:var(--bg)}.kp.dk span{color:var(--bg);opacity:.8}
-.kp.or{background:#E8590C;border-color:#E8590C}.kp.or b,.kp.or span{color:#fff}
+.kp.or{background:#B93F08;border-color:#B93F08}.kp.or b,.kp.or span{color:#fff}
 .val{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:22px;padding-top:20px;border-top:2px solid var(--ink)}
 .val p{margin:0;font-size:15.5px;color:var(--mut)}.val b{color:var(--ink)}
 @media(max-width:900px){.kpis,.val{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="sec" id="results">
-  <p class="ey">Александр Безуглый · Директор по данным · 13 лет в М.Видео-Эльдорадо</p>
-  <h2>Данные — в актив. Быстрее, дешевле, с ИИ.</h2>
+<section class="sec" style="padding-top:30px" id="s-results">
+  <p class="ey">Директор офиса больших данных · М.Видео-Эльдорадо · с июля 2013</p>
+  <h1>Данные — в актив. Быстрее, дешевле, с ИИ.</h1>
   <p class="lead">Руковожу офисом больших данных: команда 70+ человек, платформа для 1000+ сотрудников, единая точка правды по KPI для всей компании.</p>
   <div class="kpis">
     <div class="kp dk"><b>750→280 ТБ</b><span>объём хранилища: убрано дублирование, архивация и вывод неиспользуемых дата-активов</span></div>
@@ -151,34 +238,6 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 </section>
 
 <style>
-.ai{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px}
-.ai ul{margin:0;padding:24px 26px 24px 46px;background:#2546D6;color:#fff;border-radius:20px;display:grid;gap:14px;font-size:17px}
-.ai li::marker{color:#FF8A4C}
-.ai .side{display:grid;gap:14px;align-content:start}
-.ai .big{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.ai .big b{display:block;font:700 44px/1 Unbounded,sans-serif;color:var(--fig)}
-.ai .big p{margin:8px 0 0;color:var(--mut)}
-@media(max-width:900px){.ai{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec" id="ai">
-  <p class="ey">ИИ в ежедневной работе</p>
-  <h2>ИИ — рабочий инструмент, а не пилот</h2>
-  <div class="ai">
-    <ul>
-      <li><b>Единая мета-модель над core-витринами</b> — AI-агенты отвечают на достоверных данных</li>
-      <li><b>Метаданные и онтология</b> собираются с помощью ИИ</li>
-      <li><b>Data Catalogue 2.0</b> со встроенным AI-агентом</li>
-      <li><b>Собственный аналитический AI-агент</b> — ответ на «покажи продажи сегодня в Санкт-Петербурге» прямо в мессенджере</li>
-      <li><b>SDD</b> — команды платформы и инструментов ведут AI-разработку по спецификациям</li>
-    </ul>
-    <div class="side">
-      <div class="big"><b>100%</b><p>сотрудников Дата Офиса используют ИИ</p></div>
-      <div class="big"><p style="margin:0;color:var(--ink)"><b style="display:inline;font:700 16px Manrope,sans-serif;color:var(--ink)">Миграции 2025–26:</b> собственная сборка DLH on-prem и полный уход с Yandex Cloud Managed Greenplum, единая платформа отчётности, отказ от ряда legacy-решений.</p></div>
-    </div>
-  </div>
-</section>
-
-<style>
 .tl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:18px;position:relative}
 .tl::before{content:"";position:absolute;left:0;right:0;top:44px;height:3px;background:var(--line)}
 .st{position:relative;display:grid;gap:10px;align-content:start}
@@ -188,15 +247,10 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
 .st p{margin:0;font-size:15px;line-height:1.45;color:var(--mut)}
 .st.hl i{background:#E8590C;border-color:#E8590C}.st.nw .y{color:var(--fig)}.st.nw i{background:#2546D6}
 @media(max-width:1000px){.tl{grid-template-columns:minmax(0,1fr)}.tl::before{display:none}.st{grid-template-columns:110px minmax(0,1fr);column-gap:16px}.st i{display:none}.st .y{grid-row:span 2}}
-.bt{display:grid;grid-template-columns:1fr 1fr 1fr 1.6fr;gap:14px;margin-top:36px}
+.bt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
 .bt .kp b{font-size:clamp(22px,2.2vw,30px)}
-.me{background:var(--ink);color:var(--bg);border-radius:18px;padding:18px 22px;display:flex;gap:18px;align-items:center}
-.me img{width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none}
-.me h3{margin:0;font:700 19px/1.25 Unbounded,sans-serif}
-.me p{margin:6px 0 0;font-size:15px;opacity:.85}
-@media(max-width:900px){.bt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.me{grid-column:1/-1}}
-</style>
-<section class="sec" id="path" style="padding-bottom:64px">
+@media(max-width:900px){.bt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}</style>
+<section class="sec" id="s-path">
   <p class="ey">13 лет 6 месяцев · М.Видео-Эльдорадо</p>
   <h2>От SAP и Hadoop до собственной платформы с ИИ</h2>
   <div class="tl" style="margin-top:24px">
@@ -212,9 +266,34 @@ svg#map{display:block;width:100%;min-width:900px;height:auto}
     <div class="kp"><b>1 точка правды</b><span>по основным KPI для всех подразделений компании</span><span style="color:var(--ink);font-weight:600">+ API по данным для внешних потребителей</span></div>
     <div class="kp"><b>70+</b><span>человек в командах разработки, аналитики и поддержки</span></div>
     <div class="kp"><b>1000+ MAU</b><span>инструментов платформы данных</span></div>
-    <div class="me"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCADgAOADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3KPwXYx2yLCqqAOMVa/4RSyulRWUEpXz74R/aRuYIY4NQVZQBjeTg16Z4e+N2i3zDfJ5Rbru6V9JVweMV3F39D5yOJwsXy1I8vqv12LvjL4P22uRl7UiKbH3sdfrWxaeD5bPwX/YxILiEx5A68Vo6R41sdbuRFaTJIO5BrpcqR2rirYzEwUadXpqddHB4WpzVKXVW0PnnTvhxrsc0sRgCqpOW7GvKviJ4FlXVXSSFllBwTivthTDvKjbu9Kxta8H6VrUyyXVtG7DuRXpUs/53y4iN4nmLh/6vL2uEn73mfD1p8N7qcZS3lcdyFOBV1vC+l6Zbt9ow0o9a+0n8M6dDYtZ28EcYZccDFfOvxK+D2o6VJJc2pe4iYkgDkrXbhMbhazcVCz6XIxlHF0+VznePW3Q800rUdIsy0flLu7V6J4MkFwrgWvmIwOCR0rzL/hX/AIhINyNOuNi87ghrv/AV/eadEEmXYo4YEV6NCbmnFI8fNKVOMVUjK+up2+lWOrzEp5rrAhyFJ/StLVs3dibeW2PA5bFSaP4htPtaQgg7utdTfa3oaWrRTEbiOFRcsa4cXi3QkpVI2RWXZesRBwpSu/vPENTsoY9wGOKx0ufLBjHNdzqnhqHVLqSSFpoYWOcHGarR+BNOjGXe6ZvXdj+lKpxRl8Pt3fod2F4PzKUXzxt6s4C4LgnPesLUtgkGOteuTeBtPkTG+dc9wwP9K53UPhdDOzNBqUqN1AkjBH6VzviTA1dIz+9Hp0uGsdRd5RXyZ5VequT61kSxhie5rvNf+G+u2UbSxRJeIOcwn5vyPNcels8bMksbI4OCrDBFaxrUqutNpo6VSqUFaorMyWiZeoxUbKRWzPErDntWbcR4fjmuWvSVtDop1eYqnr0oB5qQwuf4TVmw0ua7lCopNef7KXNZG0qkYq7ZNbaZ9qg3g81RubOS3fDKfyr0bwz4VgtZVe+nCxHqopfFFrps8wtdPUOScDAr0KuXqVO8tGePDNY+1cY6o85t7cfek4AqwYrq+G22hkdB6Cu7h8D2umxLcavKojPO0Gtm38T+GdHjEVvBG2B3ArjWDaXLsjreNi3zWuzzIeFNXMfmG0cL6mn2vh7U1lDJAzY/u19AaJ438L6vpTxXEUUMyqeCBg07whoJ1w3FxbW8ZRWOzAojglB8wvr/ALT3Uj5shuHQgKa6DSrydWB81lH1rmY2AYE1oxXqqmBXqYarbVs1xVFTVkj1D4b+NbrTvEsQFy3l7huGeor6jl+INja6Q07yAsqZ4PWvhHRbyW31JZo2IINeq23iGW600jeSdvrXQ8NSxtnPdHhYypWwErUFpL8Gd0vxv1GLxGZFIaEtjy/QV1/ir4uan4fNhevbKbScfN618uy3kkOqGRm6NmvUNX8Snxh4Wt7DywDAB834YrR4KlUmrQWmhz1K1XDRXNN2dvvPZ/DfxMh8RzpcowjXupNddrc0N9p4lUq4HJr49s9QvNEjZEkIA967Dwv8UNVt7f7PJMXh9GNc9bKIuSlSdrdDWGZVqcJKquaL69fuPpbTrC01DTwqxphhzxXmPjn4YpYTvfW95HbRyHlW7n2A707wn8VIIy0ZV3YL8sa87m/oKfqOpXniC7+03r7n6Ki/dQegH9a+dxmYVcpqtKWr6H0GAy2lnNFSlG0V12+45vStCS3Ik8xnbpuPB/Cugt9OHUjH0FaNhpjTOiqoJNa0+jSWzrEy43DivjsZmGKx03UrSbPtMHgsJgIeyoRS/N+vcwGtlUZAxgVVnVB/DjvXU3OiSQRbyuAfU9K5q76sFxz6iuNwlHc7YVVLYrAryQPbmqsiBvmGBg/SnyMVzzjPeqU0jHqRj2ppM0uiG5baSD0+tcz4h0DTtcib7TEqTY+W4jGHX/EexrendWJ5J+vasm9f5iARXrZfip0ZrlZ5+Nw0KsLSR5Drfhy60e6MFwwaM8xyr91x/Q+1YZEYk29SDxXsGp20GqWrW1wm5Tx7qfUH1rgbPQLay1SSK9dTs5U/3h2Nff4WqqyXc+GxS+rczexlQ2bv0jOPpWxYILOMyZVSK3YZ9Nhjc7VVQOK5TVWuLtne2UiPPau2VNU9dzyIV5YluDVl5lDUddvZLl1jmbbntVnQ9eXSp/PlIkk6gnnmkg09bSyeeYZkYcCsVbdzOJHUhM15tWpOL5menCFGcXBKyX4mt4m8R3msuXYsidh2rnd5PUnNdlc20WpacqQRLuQdRXLrpzvM0ZOGBwRXFi6dSUlJG2Dq0lFxStYLOa48wLFI4+hr1z4Z+Obzw5dRLI7GIkB1J4Irj/CvhlZpg0jKAPU12/8AwjtmVK27qXHcGvQwlCfJ7x5mPxcJTtDdHi8dpJJjCnFWnsGgj3EGtTTXjCASKB9a0J4IbiI8jFdlPCrlutzuqYySlZrQ5SzZvtAAPU16Tptm9vpock/MK4g2MdvOGXsa9B0OUXliqFugxXTl9NxbTPOzmreEZR26nL6paOJDLjArW8LanI2bdDx3rQ8QaekdkduN2K5LR55LC5YqDk11TXsqifc5oOOKwzXY6HV5lQyKeTWHZ6hceeIo8/McAVqQwjUGdpTyav8Ah3w6TqHnFAyg4Un+H3rzs4xzwtB1l8vU7cpwka9T2D+Z33gDTGiQSTffYckjrXe7hEQOmK57SVjtggDZKrjoK1GmMq5z+Nfj+MxFStUdSbu2fqmEpQpU1CCskdDa6obURyIRkHNaf/CQy3pWSZiZBwPauHS5OSM9PelbV5IUI44rKFVrRDnQUnc73UteF1ZBHcDHX3rjLq+hiLE/M3oDWW2szXDMM/rwtQyvIAdsfPqeprdzc3dkQpKCsh098ZRwuB2z61QknfG1mHJ7GnpazyOGfOPTsKWTT5A65AGetWrGhUbnLbjt6cn9ay7513Hrx3rrDobSgElRwDn0qld6FbRKQzOx61cKiTInBtHGbyzNjOf51zHjW1ZrE3sXEtscnHdT1/xrt7vT1TOxCp5xznNYGpQefbXEDjO6NlOfpX2WW1nKJ8jmdJRaZ5pFey3UiK8m1T15rsraS1g03arqzYrzcFgcDI+lbujSOUzK5Kjsa9nD4h3szw8fg1KKadki/GHv7gxP8sY5FZutyC2k8pSCBVq/1GNG22+d59KxryzvXT7RLG+w/wARFZYiVotLVjw1K8lKWi7E9l4gkskZF6Gq0moF5TKvDGs9uDinL1ryVi6knys9P6rTV5Jas6nQ7q8mkAWXYPXNbUviOTRs4n3vXEW2oSWykIcUya5kuDvZsmvUpYtwjZbnnVMvVSpeS0OobT1miHl8GkfSrqGHPJHtUEGsrtXbxitiy1gXACMoOa96nKlPS+pw1HXp9NDNOmFrfzGB3CtzwxdRxKY2OGrXis7ea1IIxkVgtpv2edmibp6V0qk6TUkefLExxEJU5aHRavGj2mFbcSK5F5ItPlBmXGT3rVS7lC7SSTWF4jR5wDg8UYmd48y3HgKLi/ZyejOksBb30Ye3IDe1dlpS/ZbVI22AjG4gYx9fWvNfBCXbziKBGkYnAAr0ewVmhEMisskQKujHksD6e1fI8VTc8LTfm/yPpeHaap4urC99Fb7zoLe7jjwcjJ6cVfjvFYBQT1rlBdeY8igHavJNOTUXhbGCQDj1r88nTufe052OillxJ8rZ9aUvvUcYHQmsqC+SUA859fWr1u7zSKqrkE8k9hWDjY6FK5p2Ni0jLgdecD/PWuhtNKi8shwgY8kD+VZtrA9tB52eRWZqvir7Cj7pBkccHpThd7Ey9Tfu7eCFSF2gjrWNLPGGJLDPpXF3PjcSSEfaDg847VTbxCZnJDnGK6Y0n1M/axXU9Cl8RW8FpyQxxgmuW1nxYqxFsgVzx1VnkKnODzXO65qMUMbvcOVTpheSx9K6aOHXNdmFbEWjZGzL4mF4dsTlpScBVPSoFv3mYx3Ay+Mbx3/xrk4PEBhG620+FEPWSeTGfxxW5puqpqkbIyIsi/3HDD8DXs4arKElbY8bEU1OLvucrBoqwvIsqkyBjgVRvbW6smPBVT0r6GXwJp934cs9ZjhYzS2ysfQnGD+orgbjw1BcXuLl1xnH0r7WGDjUp3ps+Fnmjo1eWqjy6zuRbXIklXcPeuyuPFum3GifZPJTzAODiofGvg+PTpQ1mQ4x/D0rjDbSbtpU5rllGpQvFo9GKo4xKqnaxBMA7sR60i4HWpprd4+CCKRbaQru2nA715botSvY9TnVtyIAscCpkt26ngU60jzMoPrVm7RlJwQQPStoU7aszlPXlRXt+VwDW7os8YlCOcGue05GeYeladvbyLqCYB616OCm3aVjnxUE04tnoVtOZIxEO/Sqt5ZSWjFi/X1q1ZbYoUJABArnfFWrTCUBScV9FWmo07s+Vw1OVStyQ2Oj0a0t7iJmkYbhVHX7aIjagFcrpOr3P2gfOQuea6PVr+OSyDJywHJrGNaNSkzonhKlHEJ3vcd4I8RJ4b1tJXjDAHIyOK7mHWl1fVtQu4EVfNmL4+oBNeZaVGtw3mFcmus8PXKW19OhYqWRW7YHY/zr5viChz4Fy7NHu5PKNPMPVNM6KQFHJQEeY3I9aZDblmCgffHc9KlmiZ0ErMQS2AD1NS6Whe4IY7lXofevziWiPv6erCK3aNgBx/jXS6UkdpF9omIwvJz3NUpIVUgKvzd8Vh+INSkgthGr43Ej3FYNc7sdN+VEniXxnc3U/k2jsIlHRTjJ96881/xGhUoZ3nmH3kh5A+rdBUesajK+LaHcsRO1yoOW9c45wP1ofS9Mm0iWKK4JuWQ7T5ZG326V6FCkla5wV6r6GNYa8plKNbDBOfmkJ5rfi1WMqvG0njrXFHSb+F9x+RCcYc5LD3ArY0/TJmliRSzO5wBnPNa1Yx6MypTk90eup4cH2CKdV5ZOteRX0jz6pJFcxysYpSpjC5xz1Ne7WVyzaalv829FAwPpXnPi7St2oC5jXAkHzgDGWHf8qnBuU1JdjbFxULMx9S06wudHCWplE4OcKvJ9sn61LoOmyWvlPMoR2XlR2HarVkoQbQcY9hV5IwvzBiTXrYaenLM8mtS15oGrBr+qRTWcMmqTRafaptWHdhFUsS2R3zk9aytavoHvH+xu2xmJUnsKg1CBrmx2nj5sH6Hj+ua4y28Rz2jNazqC0bFSfcHFfV5di40+aLe+p8tmeXyquM4La6PXtA8EPrumvcT3yZAOF6muSvPB9va3Dh27mtj4beM4tM1BGv0L20g2n2r17VPBOi+MrA3mmTIkrDKlTxn3FevOtCLTqq8X17HgQpVk3Gm7SW67+h8065oqxYMeGxWPdfLb+UiHd6V6hq/ge+tdUawm4cHjvn6Vh33hGewvCJo+QO4pV8DGbvT6nXh8xjH3Kj1R5tLG9uQSCDURnYk5Y1v+JbQxyZ2kY9q5112mvBxdOVGVux9HhqiqwUjRsLUxqrEYNdRptkt2UKgbvWs9DDcH5CFxUCa++mz4XkKa9ai4U7c2x5lf2le6hueh2ehysy+Y3y1z3jHQhHIGU4FQW/juV0Ug4/GrVxqL6zEryNhR1r0Z1adWHLE8SlQxWHrKpU2OXjhFsnC8+tW4Zw9q0bHk1rXdvBPEEiAyBWBeWk1sc5K1ySg4eh7FOpGtvozR0qcQIcda6Pw/4W8U6lfJqNtol9NYTIyCdY/l6ZBGeoz6VznhmwN7qFrDIw2STIr/AO6SM/pXqNz8RdXsrsRw3IithkJEEG1VHQflXzPEWZSo044eEb8yf3Hv5Hlka1WWIcrctiVNM1VNLV7rTbiF4ztLSrtyT6Z96mtodreYilEJ5+boRx+tUF+IsuqeZEXDeWfmjPT6irlvKk/l3UTgxyDIXGQDnnivg22/iPr+RRfunQwwnIA5JHes7XPCDammUZ1PTitOxmV+SW4rXtrtQ67uQOMGufmcXodMlzI8fu/h7fWjbxKSV5+7VBra6tyY3UAjqSOle7XU9lcRiNwVYjqP6VyepaTYXEnyKH7biM966IV31Od0ex5Z/ZjXBJ2lj15rovCmgLbzfa5YizocICOOnWuutfDsKAl1SGMDOWrLv9YzqMWlaeEDsT85HAAHJonVclZF06Si7s6Xwzo0uo3DOdqxghck4wa53xpoU9jczCRMCNunpXXaFew+HdNH9oXUbSsSxHTP4GsLxP4oXV7mQpGrR/pjFb4Cs6dVNehnjKXtINM86kgMbYZeOzCp7YduuO9TK6Wd4IgS8DgkK3O056VdmsUIEsPpkj0r14zTquDPMcGqfMVpVHlMuBhuteP6tKW1e8f1nc/qa9dnbavPbmvG7x/MvJn/AL0jH9TXrO6St0PGk05M39F8Ri3VYJlyvr6V6P4W8V6tpjCTTLlih6rnivFN2K29E8SXOluNjZX0r2cBmab9lV2PDzDLOdc9Lc+nNP8AEularEl3q+1btRg8VzfjSW2vLhZ7SdWjIxivJH8ZvcclirexqVddubjaPNO0e9e3Sq0Yz5oM+fnl2Ia9+36m5q+gNewFuDxnOK831ez+xzmMjpXo58VRQ2JQkbgK89129W9uTIO9YZqqcqTa3PUyV14ycai0L2qae1uPPgchT2rPkgWSAkjL+tXEuJ7+3ESgnbT4bVshGGD71y8qkehCcoK0nqjCSOSNgOa6rTUlFoMtxVDUrdbfbkY9609FuYniCO1aYeCg7XIxlV1KakkTjdagSEkirEyR6tAFXhhVbWbmNY1RGAp2iBhMhVgR3FdkGm+Tuea4vk9rsy5o+nTaZcw3JQ4hkVz7gEE12EfhJbnXJxeN51g0TSwspxySMD8M1stpcM/hozxhPNA5Gaw/DPiGVoJNJm5mt8mD+88fdR9P5V8zxdl0pUY4ij9m6fp3Pd4NzhVKs6FXTms16nK62i6HeRxWYIRWJYnq/pn2rvtFtTF4UsbpWTfPunCg8qCSMH8qxfEng67voW1KyH2iPG4RoDnH+NU/DnivdYjRp43ja2BKAqchc5IP0zX5/wDFFWP0GUdzq4NSMAD78cZ9hVv+2lBUK55wetYtmFlHOHB4JqC+tZInEiNke1TyJszjUaRvz60XY4kwOmQeav6Ti4dH3sCB0NcVbFvMIfBY12OlSmG1D5G4gcilKNloaRncu+JdVFrYGJSCMHn39a8wtk1GbUJL+xieVoASxHoR0HvXQ+J717wlEO7nC1s+HreDT7NbQcFl3ue5Pc04RsglPWx47qni69udSM0V1M8Y48iRBgevvWhceM5xbLDbQbXZOXY8KfYd673XPh3pGtyveQxiymbkyA4Ut6la4Cbwzd6dqXkXCxNGDlXRtwYfWu6hKm2tNjiqqrr5kmiXUnmQtePlWYZPTaDXW72gJjZuvQ+orn009Ceqj6VdkncwCGRixQYB+ldtSlFyUo6M5I1ZKLjIkuc5I459K8gurZoZ5FYcqxH6163u8yMNXnuuW4+33IHH7xun1r6jBQVaDufP15ezqWOdZSOaQE1YkTHFQEYrlxGG5JaGkZio5U9a0rW/aJcVmovNSA44rowc5U9WZ1YRnoXpr5pFIHeqb8nrQGNKSAa7pS51qRGCjsaltfx6ZcEp8yntUl3rsckiugwazLmzZovPjBZao59az9vKGhlHDU5vm6mxqGp/blUAciqlvcvA3BIptlEZXxjNWLiwdOQDXVHmkuYdqcP3ZBPfySt8zZqxZ6vPasCjEYqm1u4OMGmshXrUqU4u5bp05LlsdvZ+PL2O2MO8lSMday/7dukvku4HKTI4dGHUEVhW0/lnBrZ0+1W5kDHpXX7aVdcktUef9Vo4aTqQVj1/whq+reIgl34enig1BfmuLCV9qse7R54we61teJtV8QXqf2RJo8MM8ygSyxxY493xjFcf4TsnijSe0kaK4iOUdOCDXUz+NdfkUwTCOU9N2MZr4/NeEcRCfPhI80X06r/NHu5bxhhal6WKlyyXXoznooLnw/fDTdQdGd13o0R4I9PqK2oIhcRbd33Dk5965XWlu3c3cxPnq272x/8Ar/nWrpOrJPBubAI6g9M+lfO4vBVsLP2dZWke/hcbRxUPa0HeL6llrZhLgpjAySOlWhcOkYVVLEjJIPaoWvEmLD5eOAQaQ3KrkDaDXI7nUnYz3GbpGf8AvDg/ypdQ1+KxLTPLtVRgsTgUy724Z92G6isRNGXX7sfazi3i+bae5+laJK2pm27jX8V3viCQWunQXN5zwsR2pn3Jq9ceGvEkNuXkFhaF13BXmLt+AwK2YNSHh63eHTo4o0xtHlqFIrAu9RmnmLyysSzdd2a1py191Fzkkve1MaXStRmBWWaYP03BggH5VYs7G40zg3Ms6N97zDnB9QavQSCSUtvyB29qS4uVZSoIPFekmpxStqebOVncsxt8gAPHTFcPqI868ncD5WckfnXSXF6bOxlnbBEas3144rNmgW6hS6RRiUZIHQHuK+qya38N72Pmcym1Ln6HL3FscEgcVnumG6V1jWe5SMVnHRmmkKpzXqVsK56JHPRxcUveMiCDc2OlMnQpJiuusfC5+8+RxWHrOmtaXLDnFYVsHKENi6ONp1KjjFmWoqRV3nAqSC1aQjg4NadtYbHDFaVGi2rG1StGJn6fq4gtWhcBgRxms6RwXJA6moRTuteCsZOUVDsdaoRhJyXU3fDkRuboRKMsa7K60B4EBkXBPqK5TwUSmrRORwDzXpPizUUa2jMYAwK+xyyCnQ5pHy2a16kMXGnDZnMPoEbRFgATXMalpzwsx2HFdJa62QwVz8tTXklvfxMFAzW9WjTqR90qjXrUZ+/qjgdjKelaum33kMNxxUs1gAx4rOli2SYzXmJSpO57DnGsrHp3gvxEkFyoJBBPeuzu7qH7QJ0j4Y8ADNeP+GknNwghRpHYgKqjJJ9AK9hjuP7IsollaFtQC52Dnyjjuem6uvEZtSwlD2lXWXRdz5qrkE8XilGj8PV9v67HPeN9Zh0iSOO4iUvIo3oOqKev447VzguJLKdgrZXjp0I7EVP4q0V76xNyzrJMGLOTx17/AJ1StIzd6RGGYNNajy2x3T+E/h/SvzXMcZUxdT21V6/kj9FyvBUsFSWHorRGjFqjZzuyO49alk1h/s4RRjJ5PpWC++HlOPX3pFu8/K3y85rz+VHpc7RrPfu3BIJ755xVqyaVyBG5APOKww2WBJOO+K1LG5jR1G7aRz6Y/wDr0cuguZ3NOHTbm+kwhCg8HP61dufCcEcJWeeUyYyGXpmtDRtQt4kWechiPup71BqfiN5+V5zxn0rJXvobqzWpgjRUWEiC4cOBgiTHJrHVZlnZJFwynbit+W8JBfaMnk571l30sce+4kYAAHJP869XCT6SPOxUP5TmPGupi3tEsoz88zZb2UH+p/lWh4amN5pRizgqu8D371weuag2palNcEnaThAeyjpXWeAnkmCQIx3FsAeterh8S6deM10PHr0PaUpQZtWluJXKmtbTNHUXGSnFZc7NZs5U7XRipHoRVmw165OfnTpwWFfYUs4w/NaaaZ8tiMtxMoN02jpri1hhhLKBnHauF120+03GNvFdJYa+fPX7ZFHMn8So2DV3VdOsL9kubBZmjbsU5HtxXc8Zh8TG0Zffoebh6GIwdT34t36rU4eHTY7eAueorNub/wAtsKK7LXdDuvJAs7S4fI5AQ1w9/ourQMTNp15GB1JibArjrVIQ0i0e5goyre/NP5nMinqMU0DmniviqEdbn0c2dX4NiQymQkAiuq1aeOe0KjGQK4Tw3cGK7CbsBq9A0zwrqevMy2cRZOhkY4UfjX3GCxFOGFvJ2XmfMY3DSnik1q+hwjyEXG0HjNW1ufs3frXp+k/BKASmXVb55DniO3+Uf99Gu10vwZ4f0MiS002HzQcb5Pnb8znFeDVz6hSb5PeZ7cMtqVEubRHkHh3wNrPiQiY2z2toTzPMNmf90HrXVWfwY0iFlbUb+4um6kR/Ih/rXpqurjZtDEcZB6VWmdUcBsbUxtB/iNeDic8xFZ6Oy8j06OW0qa7nKv4csvDcYXRNOSC4YbWuCSxTPuTwazE024kmJlljIY8ySP1zx1PX6V113KjqYkBZ925yeVwPeqbQkW0qwIrttJAZOCSOgFeVUrTqO83dnbClGCtFGdJp8bWT28r53qVDE5A/CvMF1IaP4iME7kwMxhkLDHBPBI/KulufFUlp8kwIjUbPLXqvPbP8hXB+LcatqAezjLKsZklZR0UEfMfzA/GiMObRhKfLqjo7+za0uCmMq33T7VnNGDwcA5qx4c1ZfEWkKkzf6VbgI57n0b8adLbsHKsMEHmuazi+VnUmprmRAgeMYGfpmnggc8ofU1ajQMvOMjjp1qUQIRzzRzC5SKK7cYBmyB71Y+1QIuXnUD0DVQ1AJCh2ADPU4xWHL8659faqWuom7HQXfiO0iDCN2mP+z0/OuT13W7nUEKMfLh/uA9fr61LMAicDBrAvZzM5jToD8zCuqirvQ5q87LUpH5345JPFel/DZF07WY4nyGkgYA46H1rg9EtPtN+ueUj+Y+/pXb6MfL1W1ZVO4OF49Dx/Wt6j6HNTXVmn4yhay1iZmz5coEgJA69/8+9YUF9kjb0btXoGtaTH4gsPsk8gS6XmKXjr/PHrWV4V8INYqL3U4wZgSIomHC4/iPue1bKu2uZEOkk7MowW1wIh5qFA3QEYNdJoFzMtqYZIzJGucgrkirMej3WoSNLOECKwKkngCtImHTv9WqMBnODjFVWxF42FSoWdxwWaRP3cjwpjIjblB+fNSRpdqAZHhKj2I49OtQW+b1wTvUE52kHp7elaRjj2KGGQD9wY/rXLHENM6HRTWp8vhealWLccCmCpImKtkV79GMb2aPMk2df8OvBk3iXX0jfetpbgSTuo7dlHuf8AGvo2006CwjitoEjjiUfKiL0GK5n4T6LFp3hC1neJhNeDzmJ6nPT9BXUi52ybN4VTnAPO4evtXiZhi5VJunF+6j0cJQUYqUlqxZAFHGeDjIFML7Mp95S2TkdPyqVSHCsATg8Yz/n86ydf0jUZXivtPneO4hRlEJbCvkjnB4yMd+oJGQcEecn3Ot6GrHEVx88a+3/16ilspA7OwQkYwwz8o9BXMab4wS4uTYaju0+9Emw7j+6Z/wC6Cfun/ZbB54yK6ZLudU+eaLCnAXHf0oaaBNMqXGniRVQl2j6sGGM/U1nagypHtWds7jlVB6dxW1LPvTfhmGemf881zmuSBSzcspGCdud3t9aFqNnmfj7ZDO09v8i5/eAD17/WsDwvD9t0jX7pg5IEEKnsAXJOf++ak8eX7wvLDjaSxzg9TW58ONGnk8HapLGGKSm3LkxZA/eH+Injt0BPPYZrrirRucdSV3Y858O6w2janFPk+WfklHqv/wBavT7uNLhRKgOcA7scNXkslvsvJ7dvvK7KD6EHFen+Eroy6EqTNtkgGxueeOn6YrHGQ2mjfB1N4MfEAvanmRVyT0/lWfPqkfmNyM561mXeufvNiuAPWuWMWzrlNIu6i6zvtXOB3rNkkQDg5FUrnWEwR5mT9aoTaopBxkgD8zXRGlIwlVQatfkAxxn5mrJfMaBP4m5P0qUHzN1zKVx0VT0J9KrMxc5Jya7oQ5VY8+pNydzp/C9uFt2mKg7mwD611Xh60a41aEqNwQ7246Vl6Pp0q29pawrmVwABjqTXqGh6FFp1uEjjQPj55D95vUiuepNHRTjcry6fK0odCu1m+bHB+laUsV5a2zZfJj5IU5wPpVi8mtdLgkmu7u2tIwQd9w2Dj/ZUcmub/wCE90t3EGn2NzcI52C6lYIZM8fKvUjuTwKmm2XNIW58WThfIhTzieTgdAataHZTXsvmDO05PzZFM0fSsMhAAAbJBHHXjFdPGphXHAOckA0pSvoCj1Y9UWFNgwzAkHj9aRyWzhQ3y8L/AJ96jaVkcsMrnB6dPc1AXLgsWI3DqDwf0pLQb1PmtEywBrvvAfwzuPE0yXlxuh0xGO5+jSY7L/jWR4f8Mf2zq1naq2VmlVWx2Xv+ma+l7KztrW3ht7SGNI41VFjXgKB2r6DMazwsVBL3meXhIKu+a+iJbBY7CBYFA/dKFQDsAO1RzTL5pw2AeSO369qnWL77g7Tk/LnBHNZ87yWkxBPfIA+bPrxXzN7s9lIsukTgBeUPPGeR9KkcbouQcBRz7UW+6RP3QzuOSpOCae5dFx0ZeuPWgZy3jew0+eJGkgdbxhtSUYDFBz8wOQ49jXK2fii90ECKSNZbSPH3SSig9+csn/jy89q7DxFpN5qUz3ifMqrt2IOQMdc+9eReN5L6xRJLWGeLY2WlQ/cx2x261rT10Mp6ans2maxZ6zbia2lDAsAFBG5fr7HsRwazPEI/0Zmit9uMkO2fyAryPwn4me5nbZJFbaiASnQRz+oAPCseOOh9jzXp+l+IhqkJiddlzGm2WFweOeSvf+valKDiwjNSR4n8QABdwBUI45Pqa9M+FhaPwTrq53IllA20jIDeZ19jXLfFXQ5GUahGhCxkEjHO0mut+F1hPL4S1+RY2MR0+EFwOA24HHr0z7V0p3gjkmveZ4xrcYt/EWopzxcyAZ92NTaZ4hvNHdjCVdHGGRxkEVN4shUeL9ShI4abIHpkA/1rMks5Q2EIbJwAeDWzSkrMhNxd0WNQ1hb2UyruhZuq9RmqReBo2Z55TJnhQnH4nP8ASmPbzc5if04GahaN1PKsPqKShFbDdST3HGRB0BPuamtrK4v5MRRswwWOATtUdSfQVFaWsl3cx28Y+eRto9veu5vbaz8NeHZolkP2zUUwuyRWMMKno69VZjz9KbdidziLuVXcJGMRpwo/rUmlWb32o29tHG0jSOAFUZJ9sVpaB4UuteMlzvS00+EgTXco+RM9gOrN7D8cCvQ9JtbLQ0ZtHsntgifPdSMBcNkdWkIIhU+igsR271M5padS4U29WbWiWNh4XTztTk8/UXHy2lsPMkjU9c9l46k1U1D4jag+6LSYLax25BlB+0Sgf+gL+dcfqWuQSgxQIJ4weSVKRZ9Qucv/ALzkk1i32qXN2pSSQ+WOQgG1R9AKxVO+rN3O2iNPUNShe4ae/nmvbgn70rCQ59cfdH60ml6tJJclkXZKpDBg2WOPc/y6VmaPo+oeIr0WthFvbqztwkY9WPavTNG8C6To2Bcym8mYDJ+6CfQDqRVScY6MiKlLVGt4b8RTalKYjAkbpFl3H8Rz24wK6hYneEOkGckZPZf8aZoOiKGVhDFFbjjciYB9RnoTXQLGkD+VEAikfMQPauaU1fQ6Yq25gSQvE58yI4PJIHH4isDX9bhsLV2eQxKoJBPAz1NdVr1+1nbSFZUB2noMnH07V4f4g1OTxJq32IEmCFv3xX/lo/ZRWtGN9WZ1JW0RU+GeotF4x0pHc7GlKt9Cpr6NjiZ5DMCAAcg9MY9D36V4L8FdIN74mmvSuRZQFgMfxN8o/rXvsUOYYgzyEbQxYnGfw9a6s1qOdRX3SMsFDli7dWW0Hlqyu5jzjOec/Ssu/hErK7MMdQT1NaEbhUbA3AYAZu1VruNiyhVwMHknO3jvXlo7B9i0ZjDKDk8gsuStWoy8ibEKsOpbp+tZllKBGwMxZgeAhxjjsKvpMxh2hWOeTkEAfhQMUxG3AUMeVHyqcjmsDxNo1pq9qwdWWUDG5R932/8ArdK6HyjkonYd8/n/APrqvcwLhmwG2jkt0GfTNCYNHzB4u8M3Xh7U3RoysZ+dWHHGetbWg+JH1CNRfTmK6gwY7pGKsx7bmHQ44z+B4r1PxT4eh1my2SqSRnZkjIb2/X61weneBBp2pp5o/dtlXRxlXXHO3/A10qomtTm5GnodLDPbeJrWXStWvpYpZU8otJtA56Hdj5T/ALJ4PYmr3hqwOgaDqlmVt55LO1EMyuHynB/eDbwCNuPm4+auO8Q6Fqng1I5pklvtF3ZMkZ/f2gPofT2OQaZ4Q1gahr09rBqVxLBd2kwEgcwlyEJUPg8AHqM4OD7VUFfVbEVX33OB8Wzeb4kkuQP9YEb/AMdH+FQM+2XcDnI4qTxLEYtRUFkZlUKSjBgSCRwRwR71XzuhU45ArpWxzMSa5ZgFDbecnHel8x5QSzZA4qKTpuHPripIVaUCNQS7kKoHcngCmB1Pw38Nre3VxqVyP9DtlMkrcjEa8vj3PCj3NQay2sfETxLdXMUTsrPl2c/u4V/hTd6Adup5r0XVdJsvCPgCKwM0iTNJGtyqfekJPyouDk5Jdjx12+lc5qGv6foVskMkEMkwGYNJhO6OPPecj7xPUoD/ALxNYub3RrGC6mh9l03TNEsnlnlNlaRBIyMKJ5c/O0a85y2cyHgcYyRxx+r6vNrYMasIrFCcRoTt9cD19yeSajuptT8RXTXuqXDOWPCg4VR2GOmAOgpXRQPJi2kZx6VCVjZ6oy5SGGxCSo98V0vgv4e6j4tkMwH2fT4yBLdP0x3Vf7zfy710Hgr4XnVtmqav5kWmjBVFOGuPoey+/wCVd5d6pBDElpYRpFaRKI0jQEKo9Rn+fepnV6RHGn1ZFb2mm+GbI2GjWqrEuG3k5aRu5JxzV/TNLbVZo7iRCkhIIGwce1UdLt3uJjGQsuTneQQD6cdDXaabYwWtuiwhiWxnae/fFc8mbpE1xFtg+zRDao6hRjn/ADmsqeYWsBaYrGEyOTjIrTvJFhctIzLvGMlc9PWvOfiB4lkiikjeQGFBuL/57UQjzOwTlZHK/EDxLIzrbWrIZ5SUiZRyBnkn6VzuieTproiKGli+Ynruas62upNQuZL6VXeaQ+XEg52jsBXpPhXwCLKMan4hPlDbvWyyAzDsXPYe1dcmoqxzRTk7kXwIsxHp2p3ci8SzLGvHXapJ/nXqpl82ARgDCZOGH+fWuM+GunJp/gy1ZA26WR5mOM85IB/QV1djO0hZvs5kcLkKTwx6c+gqsxf+0T8mPCfwky1CSMeZ8iqOpPP5VBeRAxs4bjHClsYH4d6mcOHyiMkg5wACB/Om3qrIhGwqrEE5fBPTGelcB1GdCEEhOGXJwwxjI/CtVP41BMY42gcZPashZDBKJAOMHhQQ31+laEMyyxNIVL8jODng0CLMZVQQ8uCTuBB6EevFORvtEbDLFScZz1/Coo5HEb7yka4OCcZP4VI7PIMjG1cY+Xr7Y/rSGZN5bRvI5QuCAQpJ4B+lUrWxt7oiKRAzbidrdj6g9q2pIXkyzqm1RnGQeazQxtrpWhAcnqu7qPY1QiW809ZYWtZcPEqbSkozu7c+teS6B4dHhz4nxWlrLHFAEknQM23CFTwM9ee3XA9q9muCtzBHMisRGuQuOPpXkfxPsLeXxJaTzIrb7KQojyeUsrq/A3HoMH9K6MKnKfIupzYtqNNzfQ4+905ddTUk3I+oQl7iJkIKyhWbeoIHORyOnTNctAd0JHcGvQfDsdouoXzWvllbWOC4wjeYqnIV1yeq5auR1zTxpuu6haonlxiXfGvojfMP0P6V1P3ZuDOVPmgprqZiAlgoBYk4wOpPpXovh3wtBoIW8vrV7vUowJGjwDFZKfulz3c8YHJHXtmqnw/0KFIJvEN4yxx25YQuy5Ee0fNJjuckKo7sfaof+Ein1e+upIo1gsIARFEO7sRlmPVnIHJP8qzlK7sjSMUlzMj8X6xe6iIooZDvaQtuz0wOv15rKsdOitB5sknmzHk/WluZJJLljGGLfyro/CXg2/8AE9w4VvLCEHOCevb8qmUrIuEbmTE8k8nlxq3OEAUck9gK9N8HfDSKyVNS8SRg8Bo7NugPXMn/AMT+fpXQeH/BukeDiLog3l9g/PIQPLPoo9ferOparNfKBtU564cA/WueU77HTGFtWM1XV7q5cRWxCRKQhCAEYxjAHasmw0y4ubp5XWVFLZHTCg9yOlaFlpjTTB3BIyWZlkPXgYI966OzsowQzLLkD5UwACf8Ki9irXDTNNgtVCLCXYoR8gxjPWteFViXy1GwKvCkdfao1tRFIv79sgkkFsdR6VT1C+NjHJ90ZGFHb65qNyjF8S6x9gjkBkVCwwq+nH6V4T4r1G58Q6ymkWKPIzsNyrzk9h/U11Xj3xKsMczxsHz8iAHO5j/DWv8ADTw3pvhbT4tV1d1m1XUHVdpPKBug/lmuqHuRuc8vfdjV8CfDyPQ7UXk0aTX5j+TIG2P/AHf8a6h/Ci3Uvm3dxt29R94j/IqHX/FMOiloVkjMifKoBPSvO9Z8dXt3IQLg7P8AZPapjGUtSnJRVj//2Q==" alt="Александр Безуглый"><div><h3>Александр Безуглый</h3><p>Ищу роль: CDO / CIO / CTO</p><p>Москва · офис, гибрид или удалённо · aabezugly@gmail.com · +7 905 535-50-15</p></div></div>
+    <div class="kp"><b>МИЭТ</b><span>Московский институт электронной техники, магистр техники и технологий, 2010</span></div>
   </div>
 </section>
+<nav class="more" aria-label="Другие разделы"><a href="#platform">Архитектура дата-платформы<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#talks">Публичные выступления<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+</main>
+<style>
+.tk{max-width:1400px;margin:0 auto;padding:12px 20px 0}
+.tk article{display:grid;grid-template-columns:300px minmax(0,1fr);background:var(--panel);border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.tk .sd{background:#B93F08;color:#fff;padding:30px 26px;display:flex;flex-direction:column;gap:18px}
+.tk .sd img{width:150px;height:150px;border-radius:50%;display:block}
+.tk .sd b{font:700 21px/1.25 Unbounded,sans-serif}.tk .sd p{margin:0;line-height:1.45}
+.tk .bd{padding:30px 34px 32px}.tk h2{font-size:clamp(22px,2.6vw,34px);font-weight:700;line-height:1.2}
+.tk .bd p{margin:16px 0 0;max-width:760px;font-size:17px}.tk ul{margin:16px 0 0;padding-left:22px;display:grid;gap:8px;font-size:17px;max-width:760px}
+.tk li::marker{color:var(--acc)}
+.tk .ln{display:inline-flex;align-items:center;min-height:48px;margin-top:24px;padding:0 20px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+@media(max-width:820px){.tk article{grid-template-columns:minmax(0,1fr)}.tk .sd{padding:24px}.tk .sd img{width:110px;height:110px}.tk .bd{padding:24px}}
+</style>
+<main class="v" id="v-talks">
+<div class="vh"><div><h1>Публичные выступления</h1></div></div>
+<div class="tk"><article>
+  <div class="sd"><img src="talk.jpg" alt="Александр Безуглый, портрет докладчика"><b>Форум «Управление данными 2025»</b><p>24 сентября 2025<br>Москва, Radisson Blu Leninsky Prospect</p></div>
+  <div class="bd"><h2>Мониторинг качества данных – все загрузки в одном окне</h2>
+    <p>Как навести порядок, когда загрузок очень много: Airflow, фоновые процессы в системах, ETL, и у каждого свои средства мониторинга. Доклад о DQ.MON — едином портале, который показывает все процессы обработки данных.</p>
+    <ul><li>Как добиться, чтобы процессы и системы работали согласованно</li><li>Как отличить важный сбой от неважного</li><li>Что восстанавливать в первую очередь, а что поднимется само</li></ul>
+    <a class="ln" href="https://www.osp.ru/lp/dm2025" target="_blank" rel="noopener">Страница форума на osp.ru</a></div>
+</article></div>
+<nav class="more" aria-label="Другие разделы"><a href="#platform">Архитектура дата-платформы<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#experience">Опыт работы<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+</main>
 <script>
 {
 const NS='http://www.w3.org/2000/svg';
@@ -290,7 +369,7 @@ const paths=E.map(([f,t,c,r,m])=>{
  const dd=d(P[f],P[t],m);
  g.innerHTML=c==='cat'?`<path class="e cat" d="${dd}" marker-end="url(#arc)"/>`:`<path class="e" d="${dd}" marker-end="url(#ar)"/>`;
  eg.appendChild(g);
- const p=g.querySelector('.e');return {g,dd,len:p.getTotalLength(),c,r,f,t,acc:Math.random()};
+ const p=g.querySelector('.e');return {g,dd,len:0,p,c,r,f,t,acc:Math.random()};
 });
 ng.innerHTML=N.map(n=>`<g class="n" id="n-${n.id}" tabindex="0" role="button" aria-label="${n.l}: ${n.s||n.k}" transform="translate(${n.x} ${n.y})">
  <rect class="tile" x="-${H}" y="-${H}" width="${H*2}" height="${H*2}" rx="20"/>
@@ -309,7 +388,8 @@ function spawn(e){
 function draw(p){p.k.setAttribute('stroke-dashoffset',String(-p.s));const f=Math.max(0,Math.min(1,(p.s+SEG)/30,(p.e.len-p.s)/30));p.k.style.opacity=f}
 function tick(ts){
  const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;
- if(run){
+ if(run&&document.documentElement.dataset.view==='platform'){
+  for(const e of paths)if(!e.len)e.len=e.p.getTotalLength();
   for(const e of paths){e.acc+=dt*e.r*speed;while(e.acc>=1){e.acc-=1;spawn(e)}}
   parts=parts.filter(p=>{p.s+=dt*speed*150;if(p.s>=p.e.len){p.k.remove();return false}draw(p);return true});
  }
@@ -343,11 +423,17 @@ const tb=document.getElementById('theme');
 function mode(m){
  document.documentElement.dataset.mode=m;
  tb.setAttribute('aria-label',m==='dark'?'Светлая тема':'Тёмная тема');
- try{localStorage.setItem('flow-mode',m)}catch(_){}
 }
-tb.addEventListener('click',()=>mode(document.documentElement.dataset.mode==='dark'?'light':'dark'));
-let saved=null;try{saved=localStorage.getItem('flow-mode')}catch(_){}
-mode(saved==='dark'||saved==='light'?saved:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+tb.addEventListener('click',()=>{
+ const m=document.documentElement.dataset.mode==='dark'?'light':'dark';mode(m);
+ try{localStorage.setItem('flow-mode',m)}catch(_){}
+});
+mode(document.documentElement.dataset.mode);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',e=>{
+ let s=null;try{s=localStorage.getItem('flow-mode')}catch(_){}
+ if(!s)mode(e.matches?'dark':'light');
+});
+addEventListener('hashchange',()=>{document.documentElement.dataset.view=viewOf();scrollTo(0,0)});
 }
 </script>
 </body>
